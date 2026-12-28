@@ -250,10 +250,10 @@
 @media(prefers-reduced-motion:reduce){.mission-window{mask-image:none}.mission-track{animation:none;width:100%;will-change:auto}.mission-group{min-width:0;flex:1;white-space:normal;flex-wrap:wrap;gap:8px;padding-inline:0}.mission-group[aria-hidden="true"],.mission-pause{display:none}}
 </style>
 <style id="daily-heading-emphasis">
-.daily-hub .daily-heading>div{position:relative}
-.daily-hub .daily-heading .daily-kicker{font-weight:850;letter-spacing:.09em;display:inline-flex;align-items:center;gap:7px}
+.daily-hub{scroll-margin-top:96px}.daily-hub .daily-heading>div{position:relative}
+.daily-hub .daily-heading .daily-kicker{font-weight:850;letter-spacing:.09em;display:flex;width:fit-content;align-items:center;gap:7px}
 .daily-hub .daily-heading .daily-kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:#2457db;box-shadow:0 0 0 4px #2457db17;flex:0 0 8px}
-.daily-hub #daily-heading{position:relative;isolation:isolate;display:inline-block;letter-spacing:-.035em}
+.daily-hub #daily-heading{position:relative;isolation:isolate;display:block;width:fit-content;letter-spacing:-.035em}
 .daily-hub #daily-heading::after{content:"";display:block;width:72px;height:5px;margin-top:7px;border-radius:4px;background:linear-gradient(90deg,#2457db,#54b3ff);transform-origin:left;animation:daily-accent-reveal .85s ease-out both}
 .daily-hub .daily-heading p:not(.daily-kicker){font-size:clamp(15px,1.2vw,17px);font-weight:700;color:#273b59;line-height:1.55;margin-top:9px}
 @keyframes daily-accent-reveal{from{transform:scaleX(0);opacity:.3}to{transform:scaleX(1);opacity:1}}
@@ -270,7 +270,7 @@
 <section class="daily-hub" id="ai-moi-ngay" aria-labelledby="daily-heading"><div class="wrap">
 <div class="daily-heading"><div><p class="daily-kicker">Học mỗi ngày · Làm được ngay</p><h2 id="daily-heading">AI mỗi ngày</h2><p>5 phút để làm việc thông minh hơn, thêm một kỹ năng mỗi ngày.</p></div><span class="daily-date">Cập nhật 29/12/2026</span></div>
 <div class="daily-feature">
-<article class="daily-skill"><div><p class="daily-kicker">Skill AI hôm nay / 02</p><h3>Email dài?<br>Tách ngay việc cần làm</h3><p>Dùng AI biến một chuỗi email dài thành danh sách việc, người phụ trách và thời hạn.</p><a class="daily-primary" href="#skill-20261229" data-daily-open>Xem hướng dẫn &amp; prompt →</a></div><div class="daily-graphic" aria-hidden="true"><div class="daily-paper">EMAIL 1</div><div class="daily-paper">EMAIL 2</div><div class="daily-paper">EMAIL 3</div><div class="daily-compare">DANH SÁCH VIỆC<div class="daily-table"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></article>
+<article class="daily-skill"><div><p class="daily-kicker">Skill AI hôm nay / 02</p><h3>Email dài?<br>Tách việc cần làm</h3><p>Dùng AI biến một chuỗi email dài thành danh sách việc, người phụ trách và thời hạn.</p><a class="daily-primary" href="#skill-20261229" data-daily-open>Xem hướng dẫn &amp; prompt →</a></div><div class="daily-graphic" aria-hidden="true"><div class="daily-paper">EMAIL 1</div><div class="daily-paper">EMAIL 2</div><div class="daily-paper">EMAIL 3</div><div class="daily-compare">DANH SÁCH VIỆC<div class="daily-table"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></article>
 <article class="daily-opinion"><div><p class="daily-kicker">Góc nhìn của anh Khoa</p><h3>Đừng đo hiệu quả AI bằng số câu lệnh</h3><p>Đo thời gian xử lý, độ chính xác và số việc thực sự hoàn thành.</p></div><div class="daily-opinion-foot"><span>Góc nhìn · 3 phút đọc</span><a class="daily-link" href="#goc-nhin-20261229" data-daily-open>Đọc bài viết →</a></div></article>
 </div>
 <div class="daily-more">
@@ -279,7 +279,7 @@
 </div>
 <div class="daily-archive-head"><div class="daily-tags" aria-label="Lọc nội dung AI mỗi ngày"><button type="button" class="daily-tag" aria-pressed="true" data-daily-filter="all">Tất cả</button><button type="button" class="daily-tag" aria-pressed="false" data-daily-filter="van-phong">Văn phòng</button><button type="button" class="daily-tag" aria-pressed="false" data-daily-filter="giao-duc">Giáo dục</button><button type="button" class="daily-tag" aria-pressed="false" data-daily-filter="phap-luat">Pháp luật</button><button type="button" class="daily-tag" aria-pressed="false" data-daily-filter="quan-tri">Quản trị</button></div><a class="daily-link" href="#daily-library" id="daily-archive-link" aria-expanded="false" aria-controls="daily-library">Xem thư viện bài viết &amp; kỹ năng →</a></div>
 <div class="daily-library" id="daily-library">
-<details class="daily-entry" id="skill-20261229" data-daily-category="van-phong quan-tri"><summary><div><span>29/12/2026 · Kỹ năng thực hành</span>Email dài? Tách ngay việc cần làm</div></summary><div class="daily-entry-body">
+<details class="daily-entry" id="skill-20261229" data-daily-category="van-phong quan-tri"><summary><div><span>29/12/2026 · Kỹ năng thực hành</span>Email dài? Tách việc cần làm</div></summary><div class="daily-entry-body">
 <p><strong>Tình huống:</strong> Một chuỗi email trao đổi qua nhiều ngày khiến việc nào đã thống nhất, ai phụ trách và hạn nào còn bỏ ngỏ trở nên khó theo dõi.</p>
 <ol><li>Chuẩn bị nội dung email mẫu hoặc bản đã loại bỏ tên, địa chỉ email, thông tin cá nhân và dữ liệu nội bộ.</li><li>Dán nội dung vào công cụ AI được đơn vị cho phép sử dụng, rồi dùng prompt dưới đây.</li><li>Đối chiếu từng việc và thời hạn với email gốc. Chỉ giao việc sau khi xác nhận các điểm còn thiếu.</li></ol>
 <pre class="daily-prompt" id="prompt-skill-20261229">Bạn là trợ lý tổng hợp công việc. Chỉ dựa vào chuỗi email mẫu tôi cung cấp, lập bảng gồm: việc phải làm, người phụ trách (nếu được nêu), hạn hoàn thành, nguồn email (ngày/người gửi), và điều còn thiếu. Phân biệt việc đã chốt, yêu cầu chưa được xác nhận và việc chỉ được đề xuất. Nếu chưa có người hoặc hạn, ghi [CHƯA XÁC ĐỊNH], không tự suy diễn. Sau bảng, liệt kê tối đa 3 câu hỏi cần xác nhận trước khi thực hiện. Không gửi email hoặc thay tôi giao việc.</pre>
